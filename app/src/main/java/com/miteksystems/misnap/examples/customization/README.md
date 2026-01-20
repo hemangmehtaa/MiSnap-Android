@@ -48,4 +48,4 @@ DocumentAnalysisFragment.buildWorkflowSettings(
 ## See Also
 
 - [AnalysisFragment.kt](../views/AnalysisFragment.kt) - Shows basic HintView usage with customization comments
-- [Main Customization Guide](../../../../documentation/customization_guide.md) - Complete SDK customization documentation
+- [Main Customization Guide](../../../../../../../../../documentation/customization_guide.md) - Complete SDK customization documentation

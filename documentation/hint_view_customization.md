@@ -172,6 +172,6 @@ binding.hintView.setBackgroundResource(R.drawable.custom_hint_background)
 
 ## See Also
 
-- [Customization Guide](customization_guide.md)
+- [Customization Guide](./customization_guide.md)
 - [Example Theme Customizations](../app/src/main/res/values/example_theme_customizations.xml)
 - [CustomizeHintViewExample.kt](../app/src/main/java/com/miteksystems/misnap/examples/customization/CustomizeHintViewExample.kt)
