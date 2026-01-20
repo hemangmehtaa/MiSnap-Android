@@ -83,6 +83,18 @@ class AnalysisFragment : Fragment(R.layout.example_document_analysis) {
         binding.guideView.drawableId = R.drawable.misnap_guide_passport
 
         /**
+         * Customize the HintView background color. There are multiple ways to do this:
+         * 1. Programmatically (as shown below)
+         * 2. Through XML styles/themes (see example_theme_customizations.xml)
+         * 3. Through workflow settings (see below in startMiSnapSession)
+         *
+         * @see documentation/hint_view_customization.md for more details
+         */
+        // Example: Set a custom background color programmatically
+        // Uncomment the following line to set a green background:
+        // binding.hintView.setBackgroundColor(android.graphics.Color.parseColor("#4CAF50"))
+
+        /**
          * Observe the [MiSnapView.feedbackResult] [LiveData] to handle the feedback from the analyzed
          * preview frames and handle them accordingly, e.g. by showing the corresponding instructions
          * on screen based on the [MiSnapController.FeedbackResult.userAction].

@@ -7,4 +7,41 @@
         <item name="colorSecondary">#f06292</item>
         <item name="colorOnSecondary">#000000</item>
     </style>
+
+    <!--
+        Example: How to customize the HintView background color
+        
+        To change the HintView background color, you can override the MiSnapTheme.HintView style.
+        The HintView uses the colorSurface attribute for its background by default.
+        
+        Method 1: Override the theme colors that HintView uses
+    -->
+    <style name="CustomHintViewTheme" parent="MiSnapTheme">
+        <!-- Change the background color by overriding colorSurface -->
+        <item name="colorSurface">#FF6B6B</item>  <!-- Red background -->
+        <item name="colorOnSurface">#FFFFFF</item>  <!-- White text -->
+    </style>
+
+    <!--
+        Method 2: Override the HintView style directly
+        Define this style to customize the HintView appearance including background
+    -->
+    <style name="MiSnapTheme.HintView">
+        <item name="android:background">@color/custom_hint_background</item>
+        <item name="android:textColor">@color/custom_hint_text</item>
+        <item name="android:padding">16dp</item>
+    </style>
+
+    <!--
+        Method 3: Override just the text appearance while keeping other defaults
+    -->
+    <style name="MiSnapTheme.TextAppearance.HintView" parent="@style/TextAppearance.MaterialComponents.Headline5">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Define custom colors for HintView -->
+    <color name="custom_hint_background">#4CAF50</color>  <!-- Green background -->
+    <color name="custom_hint_text">#FFFFFF</color>  <!-- White text -->
 </resources>
