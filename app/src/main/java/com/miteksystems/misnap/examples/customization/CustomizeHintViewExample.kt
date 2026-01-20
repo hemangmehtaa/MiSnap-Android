@@ -25,7 +25,9 @@ import com.miteksystems.misnap.workflow.util.ViewBindingUtil
  * @see com.miteksystems.misnap.workflow.view.HintView
  */
 class CustomizeHintViewExample : Fragment(R.layout.example_document_analysis) {
-    private val license = "your_sdk_license"
+    // NOTE: In production, fetch the license from your server, not hardcoded
+    // For this example, we use a placeholder string resource
+    private val license by lazy { requireContext().getString(R.string.misnapSampleAppLicense) }
 
     private val binding by ViewBindingUtil.viewBinding(
         this,
